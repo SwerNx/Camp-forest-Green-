@@ -23,8 +23,8 @@ Standard macros and software auto-clickers often get flagged by modern heuristic
 Since this tool requires **zero external dependencies**, the setup is incredibly straightforward.
 
 ### Option A: Running the Standalone Executable (Recommended)
-1.  Navigate to the [Releases](https://github.com/YourGitHubUsername/camp-forest-green-macro/releases) section on the right side of this repository.
-2.  Download the latest compiled release build (`CFG_Macro.exe`).
+1.  Navigate to the [Releases](https://github.com/SwerNx/Camp-forest-Green-/releases/tag/AHK) section on the right side of this repository.
+2.  Download the latest compiled release build (`Er.ahk`).
 3.  Launch the executable (Run as Administrator to ensure window focus synchronization).
 
 ### Option B: Compiling from Source (For Developers)
